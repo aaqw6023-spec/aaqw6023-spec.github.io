@@ -447,10 +447,14 @@
     }
 
     var base = NAMES[cat] + ' ' + hits.length + '편';
-    if (cat === 'all') base = '전체 ' + posts.length + '편';
-    status.textContent = hits.length === posts.length
-      ? (input.value.trim() ? '' : '')
-      : base + (input.value.trim() ? ' · “‘' + input.value.trim() + '” 검색 결과' : '');
+    var q = input.value.trim();
+    if (q) {
+      status.textContent = base + ' · “' + q + '” 검색 결과';
+    } else if (cat !== 'all') {
+      status.textContent = base;
+    } else {
+      status.textContent = '';
+    }
   }
 
   chips.forEach(function (btn) {
