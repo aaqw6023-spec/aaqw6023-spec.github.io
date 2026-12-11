@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aaqw6023-spec.github.io/sitemap.xml
