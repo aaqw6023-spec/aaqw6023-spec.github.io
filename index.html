@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>동동이 · 책과 사진, 감정 기록소</title>
+<meta name="description" content="필름카메라를 들고 걷고, 시를 읽고, 글을 끄적입니다. 브런치와 네이버 블로그에 쓴 글을 모아 둔 곳입니다.">
+<meta property="og:title" content="동동이 · 책과 사진, 감정 기록소">
+<meta property="og:description" content="필름카메라를 들고 걷고, 시를 읽고, 글을 끄적입니다.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://aaqw6023-spec.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23f7f3ec'/%3E%3Ctext y='72' x='50' font-size='64' text-anchor='middle' fill='%23241f1a'%3E%E2%97%8F%3C/text%3E%3C/svg%3E">
+<style>
+  :root {
+    --paper: #f7f3ec;
+    --ink: #241f1a;
+    --ink-soft: #5b5248;
+    --line: #d9d1c4;
+    --accent: #8c5a3c;
+    --card: #fffdf9;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper: #171513;
+      --ink: #ece4d8;
+      --ink-soft: #a89c8c;
+      --line: #35302a;
+      --accent: #d09a72;
+      --card: #1f1c19;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "Nanum Myeongjo", "AppleMyungjo", "Noto Serif KR", "Batang", Georgia, serif;
+    line-height: 1.85;
+    font-size: 17px;
+    letter-spacing: -0.01em;
+  }
+  .wrap { max-width: 640px; margin: 0 auto; padding: 0 24px; }
+  a { color: inherit; text-decoration: none; }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 2px; }
+
+  header { padding: 96px 0 40px; }
+  .eyebrow {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", sans-serif;
+    font-size: 12px; letter-spacing: 0.22em; text-transform: uppercase;
+    color: var(--ink-soft); margin: 0 0 18px;
+  }
+  h1 { font-size: clamp(38px, 9vw, 54px); line-height: 1.25; margin: 0 0 18px; font-weight: 400; }
+  h1 .dot { color: var(--accent); }
+  .tagline { font-size: 19px; color: var(--ink-soft); margin: 0; }
+  .rule { border: 0; border-top: 1px solid var(--line); margin: 48px 0; }
+
+  section { padding: 0 0 8px; }
+  p { margin: 0 0 1.1em; }
+  .lead { font-size: 18px; }
+
+  .links { display: grid; gap: 14px; margin: 40px 0 8px; }
+  .card {
+    display: block; padding: 22px 24px; background: var(--card);
+    border: 1px solid var(--line); border-radius: 3px;
+    transition: border-color .18s ease, transform .18s ease;
+  }
+  .card:hover, .card:focus-visible { border-color: var(--accent); transform: translateY(-1px); }
+  .card .label {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", sans-serif;
+    font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-soft);
+    display: block; margin-bottom: 6px;
+  }
+  .card .name { font-size: 20px; display: block; margin-bottom: 4px; }
+  .card .desc { font-size: 15px; color: var(--ink-soft); margin: 0; }
+  .card .arrow { float: right; color: var(--accent); }
+
+  h2 {
+    font-size: 15px; font-weight: 400; letter-spacing: 0.16em;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", sans-serif;
+    color: var(--ink-soft); text-transform: uppercase; margin: 0 0 22px;
+  }
+
+  .post { border-top: 1px solid var(--line); padding: 20px 0; display: block; }
+  .post:last-of-type { border-bottom: 1px solid var(--line); }
+  .post .meta {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", sans-serif;
+    font-size: 12.5px; color: var(--ink-soft); letter-spacing: 0.04em;
+  }
+  .post .title { display: block; font-size: 18px; margin-top: 4px; }
+  .post:hover .title { color: var(--accent); }
+
+  .now { margin: 0; padding: 0; list-style: none; }
+  .now li { padding-left: 1.1em; position: relative; margin-bottom: 10px; }
+  .now li::before { content: "—"; position: absolute; left: 0; color: var(--accent); }
+
+  footer {
+    border-top: 1px solid var(--line); margin-top: 64px; padding: 32px 0 72px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", sans-serif;
+    font-size: 13px; color: var(--ink-soft);
+  }
+  footer p { margin: 0 0 6px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <p class="eyebrow">Essays &amp; Photographs</p>
+    <h1>동동이<span class="dot">.</span></h1>
+    <p class="tagline">책과 사진, 감정 기록소</p>
+  </header>
+
+  <hr class="rule">
+
+  <section>
+    <p class="lead">필름카메라를 들고 걷고, 시를 읽고, 글을 끄적입니다.</p>
+    <p>청소년이 건강한 사회를 꿈꾸며 현장에서 일하고, 가끔 기고와 강연을 합니다. 2015년 가을부터 브런치에 글을 써 왔고, 지금은 하루에 한 편씩 쓰고 있습니다.</p>
+    <p>잘 쓴 글보다 오래 남는 장면을 남기려 합니다.</p>
+  </section>
+
+  <nav class="links" aria-label="글을 읽는 곳">
+    <a class="card" href="https://brunch.co.kr/@aaqw">
+      <span class="label">Brunch<span class="arrow">↗</span></span>
+      <span class="name">브런치 · 동동이</span>
+      <p class="desc">매거진 「책 속은 삶이다」, 브런치북 「우당탕탕 학교 밖 이야기」</p>
+    </a>
+    <a class="card" href="https://blog.naver.com/aaqw">
+      <span class="label">Naver Blog<span class="arrow">↗</span></span>
+      <span class="name">책과 사진, 감정 기록소</span>
+      <p class="desc">서평과 사진 기록</p>
+    </a>
+  </nav>
+
+  <hr class="rule">
+
+  <section>
+    <h2>최근 글</h2>
+    <a class="post" href="https://brunch.co.kr/@aaqw/358">
+      <span class="meta">2026년 12월 11일 · 책 속은 삶이다</span>
+      <span class="title">당신의 올해는 몇 점입니까?</span>
+    </a>
+    <a class="post" href="https://brunch.co.kr/@aaqw/355">
+      <span class="meta">2026년 7월 31일</span>
+      <span class="title">읽지 않는 시대에 글을 써야 하는 이유</span>
+    </a>
+    <a class="post" href="https://brunch.co.kr/@aaqw/353">
+      <span class="meta">2026년 7월 10일</span>
+      <span class="title">다시 나에게 다정하게.</span>
+    </a>
+    <a class="post" href="https://brunch.co.kr/@aaqw/350">
+      <span class="meta">2026년 6월 18일</span>
+      <span class="title">삼형제 징글징글하다.</span>
+    </a>
+  </section>
+
+  <hr class="rule">
+
+  <section>
+    <h2>요즘</h2>
+    <ul class="now">
+      <li>브런치에 매일 한 편씩 글을 쓰고 있습니다. 2026년 12월부터.</li>
+      <li>읽은 책과 찍은 사진을 꾸준히 남기는 중입니다.</li>
+      <li>AI를 글쓰기와 기록의 도구로 함께 씁니다.</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>© 2026 동동이 · 이 페이지는 GitHub Pages로 운영합니다.</p>
+    <p>글은 <a href="https://brunch.co.kr/@aaqw">브런치</a>와 <a href="https://blog.naver.com/aaqw">네이버 블로그</a>에 있습니다.</p>
+  </footer>
+
+</div>
+</body>
+</html>
